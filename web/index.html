@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WASM - Sepia Image</title>
+  <style>
+    input {
+      display: block;
+    }
+
+    button {
+      display: block;
+      margin: 8px auto 32px auto;
+    }
+
+    .images {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    img {
+      width: 600px;
+      display: none;
+      height: 600px;
+      object-fit: contain;
+      max-width: 45vw;
+      border: 1px solid black;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <input id="image-input" type="file" accept=".bmp" />
+  <button type="button" id="user-button">Apply Sepia</button>
+
+  <div class="images">
+    <img id="user-image">
+    <img id="sepia-image">
+  </div>
+
+  <script type="module" src="./index.js"> </script>
+</body>
+
+</html>
