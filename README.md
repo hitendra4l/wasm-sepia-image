@@ -2,6 +2,8 @@
 
 Sepia filter for BMP images, running in the browser. The pixel loop is Rust compiled to WebAssembly.
 
+![demo](screenshot.png)
+
 ## How it works
 
 `transform` in `src/lib.rs` takes the raw bytes of a 24-bit uncompressed BMP. It reads width, height and pixel offset from the 54-byte header, then overwrites each pixel with the sepia matrix. JS passes a `Uint8Array` from the file input and shows the returned bytes as a Blob.
